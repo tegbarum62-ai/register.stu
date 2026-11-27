@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Dashboard | Debre Berhan University</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body data-page="student-dashboard">
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="https://www.dbu.edu.et/img/logo_new.png" alt="Debre Berhan University logo"><span><strong>DEBRE BERHAN UNIVERSITY</strong><small>Student dashboard</small></span></a>
+    <div class="header-actions"><a class="back-link" href="index.html">University home</a><button class="button button-small button-quiet" data-logout type="button">Sign out</button></div>
+  </header>
+  <main class="dashboard-wrap">
+    <div class="dashboard-heading"><div><span class="eyebrow eyebrow-blue">STUDENT PORTAL</span><h1>Welcome, <span data-student-name>…</span></h1><p>Here is your student information and registration history.</p><p class="muted" data-renewal-unavailable hidden>Annual renewal is available after your application is approved.</p></div><a class="button button-primary" data-renew-link href="renewal.html">Start annual renewal <span aria-hidden="true">→</span></a></div>
+    <div class="form-message page-message" role="status" aria-live="polite"></div>
+    <section class="profile-card" aria-label="Student information">
+      <div class="profile-avatar" data-initials>DB</div><div class="profile-main"><span class="eyebrow eyebrow-blue">STUDENT PROFILE</span><h2 data-profile-name>Loading profile…</h2><p data-profile-email></p></div>
+      <div class="profile-id"><small>STUDENT ID</small><strong data-profile-id>—</strong></div>
+    </section>
+    <div class="dashboard-grid">
+      <section class="panel"><div class="panel-heading"><div><span class="eyebrow eyebrow-blue">YOUR DETAILS</span><h2>Personal information</h2></div></div><dl class="details-list"><div><dt>Application status</dt><dd data-profile-status>—</dd></div><div><dt>Department</dt><dd data-profile-department>—</dd></div><div><dt>Gender</dt><dd data-profile-gender>—</dd></div><div><dt>Date of birth</dt><dd data-profile-dob>—</dd></div><div><dt>Phone</dt><dd data-profile-phone>—</dd></div><div><dt>Address</dt><dd data-profile-address>—</dd></div></dl></section>
+      <section class="panel"><div class="panel-heading"><div><span class="eyebrow eyebrow-blue">REGISTRATION</span><h2>Academic-year history</h2></div></div><div class="table-wrap"><table><thead><tr><th>Academic year</th><th>Submitted</th><th>Status</th></tr></thead><tbody data-renewal-rows><tr><td colspan="3" class="empty-state">Loading your registration history…</td></tr></tbody></table></div></section>
+    </div>
+    <div class="dashboard-footer-note">Keep your account credentials private. For support, contact the university through its <a href="https://www.dbu.edu.et" target="_blank" rel="noopener noreferrer">official website</a>.</div>
+  </main>
+  <footer class="site-footer"><span>© <span data-year></span> Debre Berhan University</span><a href="index.html">University home</a></footer>
+</body>
+</html>

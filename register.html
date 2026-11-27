@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Student Application | Debre Berhan University</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="https://www.dbu.edu.et/img/logo_new.png" alt="Debre Berhan University logo"><span><strong>DEBRE BERHAN UNIVERSITY</strong><small>Online Student Registration System</small></span></a>
+    <a class="back-link" href="index.html">← Back to home</a>
+  </header>
+  <main class="form-page">
+    <div class="page-heading"><span class="eyebrow eyebrow-blue">NEW STUDENT APPLICATION</span><h1>Start your DBU journey.</h1><p>Complete the form below. Your application will be reviewed by the university, and you’ll receive a reference number when it is submitted.</p></div>
+    <form data-form="register" class="form-card">
+      <div class="form-section-title"><span>01</span><div><h2>Personal information</h2><p>Enter your details as they appear on your official documents.</p></div></div>
+      <div class="form-grid">
+        <label>First name<input name="first_name" autocomplete="given-name" required maxlength="80"></label>
+        <label>Last name<input name="last_name" autocomplete="family-name" required maxlength="80"></label>
+        <label>Gender<select name="gender" required><option value="">Select gender</option><option value="Female">Female</option><option value="Male">Male</option><option value="Prefer not to say">Prefer not to say</option></select></label>
+        <label>Date of birth<input name="date_of_birth" type="date" required></label>
+        <label>Department<select name="department_id" data-departments required><option value="">Loading departments…</option></select></label>
+        <label>Student ID <span class="optional">(if already assigned)</span><input name="student_id" maxlength="40" placeholder="Leave blank if not assigned"></label>
+        <label class="field-full">Address<input name="address" autocomplete="street-address" required maxlength="240" placeholder="City, sub-city / area"></label>
+      </div>
+      <div class="form-section-title form-section-spaced"><span>02</span><div><h2>Contact and account</h2><p>Use an email address you can access. Set a password to check your application later.</p></div></div>
+      <div class="form-grid">
+        <label>Phone number<input name="phone" type="tel" autocomplete="tel" required maxlength="30" placeholder="+251 …"></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" required maxlength="190" placeholder="you@example.com"></label>
+        <label>Password<input name="password" type="password" autocomplete="new-password" minlength="10" required maxlength="200" aria-describedby="password-hint"><small id="password-hint" class="field-hint">At least 10 characters.</small></label>
+        <label>Confirm password<input name="password_confirmation" type="password" autocomplete="new-password" minlength="10" required maxlength="200"></label>
+      </div>
+      <label class="consent"><input type="checkbox" name="confirm_accuracy" required><span>I confirm that the information provided is complete and accurate.</span></label>
+      <div class="form-message" role="status" aria-live="polite"></div>
+      <div class="form-submit"><span class="muted">Your application is sent securely for review.</span><button class="button button-primary" type="submit">Submit application <span aria-hidden="true">→</span></button></div>
+    </form>
+  </main>
+  <footer class="site-footer"><span>© <span data-year></span> Debre Berhan University</span><a href="login.html">Student login</a></footer>
+</body>
+</html>

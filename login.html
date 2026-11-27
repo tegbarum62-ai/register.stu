@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Login | Debre Berhan University</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body class="auth-page">
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="https://www.dbu.edu.et/img/logo_new.png" alt="Debre Berhan University logo"><span><strong>DEBRE BERHAN UNIVERSITY</strong><small>Online Student Registration System</small></span></a>
+    <a class="back-link" href="index.html">← Back to home</a>
+  </header>
+  <main class="auth-layout">
+    <aside class="auth-aside"><span class="eyebrow">WELCOME BACK</span><h1>Your studies,<br>all in one place.</h1><p>Sign in to view your student record, check your registration status, or submit your annual renewal.</p><div class="aside-mark">DBU <span>·</span> STUDENT PORTAL</div></aside>
+    <section class="auth-panel">
+      <span class="eyebrow eyebrow-blue">STUDENT PORTAL</span><h2>Sign in to your account</h2><p class="muted">Use your Student ID, registered email, or administrator username.</p>
+      <form data-form="login" class="form-stack">
+        <label>Student ID, email, or admin username<input name="identity" autocomplete="username" required maxlength="100" placeholder="Student ID or registered email"></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" required maxlength="200" placeholder="Enter your password"></label>
+        <div class="form-message" role="status" aria-live="polite"></div>
+        <button class="button button-primary button-wide" type="submit">Sign in <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="form-footnote">New to DBU? <a href="register.html">Submit a new student application</a></p>
+      <p class="form-footnote">Need to renew? <a href="renewal.html">View renewal information</a></p>
+    </section>
+  </main>
+  <footer class="site-footer"><span>© <span data-year></span> Debre Berhan University</span><a href="index.html">Home</a></footer>
+</body>
+</html>

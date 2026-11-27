@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Management | Debre Berhan University</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body data-page="students-management">
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="https://www.dbu.edu.et/img/logo_new.png" alt="Debre Berhan University logo"><span><strong>DEBRE BERHAN UNIVERSITY</strong><small>Student management</small></span></a>
+    <div class="header-actions"><a class="back-link" href="admin.html">← Admin overview</a><button class="button button-small button-quiet" data-logout type="button">Sign out</button></div>
+  </header>
+  <main class="dashboard-wrap">
+    <div class="dashboard-heading"><div><span class="eyebrow eyebrow-blue">ADMINISTRATION</span><h1>Student records</h1><p>Search student records and update contact or department information.</p></div><a class="button button-secondary" href="admin.html">Dashboard</a></div>
+    <div class="form-message page-message" role="status" aria-live="polite"></div>
+    <section class="panel">
+      <form data-form="student-search" class="search-form"><label class="visually-hidden" for="student-search">Search students</label><input id="student-search" name="q" type="search" maxlength="100" placeholder="Search by name, Student ID, or email"><button class="button button-primary" type="submit">Search</button></form>
+      <div class="table-wrap"><table><thead><tr><th>Name / email</th><th>Student ID</th><th>Department</th><th>Status</th><th>Action</th></tr></thead><tbody data-student-rows><tr><td colspan="5" class="empty-state">Sign in to view student records.</td></tr></tbody></table></div>
+    </section>
+  </main>
+  <dialog class="edit-dialog" data-edit-dialog>
+    <form data-form="student-edit" method="dialog">
+      <div class="panel-heading"><div><span class="eyebrow eyebrow-blue">STUDENT RECORD</span><h2>Edit student information</h2></div><button class="icon-button" type="button" data-close-dialog aria-label="Close">×</button></div>
+      <input type="hidden" name="id">
+      <div class="form-grid"><label>First name<input name="first_name" maxlength="80" required></label><label>Last name<input name="last_name" maxlength="80" required></label><label>Department<select name="department_id" data-departments required></select></label><label>Email<input name="email" type="email" maxlength="190" required></label><label>Phone<input name="phone" maxlength="30" required></label><label class="field-full">Address<input name="address" maxlength="240" required></label></div>
+      <div class="form-message" role="status" aria-live="polite"></div><button class="button button-primary button-wide" type="submit">Save changes</button>
+    </form>
+  </dialog>
+  <footer class="site-footer"><span>© <span data-year></span> Debre Berhan University</span><a href="admin.html">Admin overview</a></footer>
+</body>
+</html>
